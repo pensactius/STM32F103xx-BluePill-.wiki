@@ -12,7 +12,7 @@ La gama [ESP32](https://www.espressif.com/en/products/hardware/esp32/overview) e
 
 En la figura podemos encontrar el pinout de la placa que veremos: 
 
-![BluePill pinout](../STM32F103xx-BluePill-/tree/main/STM32-Blupill_Pinout.png)
+![BluePill pinout](tree/main/STM32-Blupill_Pinout.png)
 
 El ESP32 es una actualización del chip [ESP8266](https://www.espressif.com/en/products/hardware/esp8266ex/overview) (usado en placas como la Wemos [D1 mini](../../../Wemos-D1-mini/wiki)). El ESP32 introduce una serie de mejoras respecto al ESP8266. Ofrece tanto Bluetooth BLE (Bluetooth Low Energy) como WiFi (el 8266 sólo tiene WiFi). Es más rápido y de doble núcleo. Es capaz de operar en modo potencia-ultra-baja, lo que le permite consumir muy poca batería.
 

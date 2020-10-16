@@ -3,14 +3,28 @@ Cuando pensamos en una placa basada en microcontrolador para nuestros proyectos 
 
 Pero Arduino tiene sus limitaciones. Una de ellas es la velocidad, las placas Arduino basadas en AVR corren a 16 MHz. Suficiente para un amplio rango de aplicaciones, pero demasiado lento para otras.
 
-Arduino ofrece un número considerable de E/S digital y analógico que satisfacen la mayoría de necesidades. Pero si queremos añadir WiFi o Bluetooth necesitamos añadir componentes externos.
-
 Es por esto que necesitamos considerar otras placas alternativas a Arduino.
 
-# Introduciendo ESP32
-La gama [ESP32](https://www.espressif.com/en/products/hardware/esp32/overview) es en realidad una serie de microcontroladores producidos por Espressif Systems en Shangai. Hay disponibles varios módulos basados en ESP32 de coste muy bajo.
+# Introduciendo STM32F103xx
+_(Información extraída de [Gadgetronicx](https://www.gadgetronicx.com/stm32-microcontroller-gpio-output/)_
 
-En la figura podemos encontrar el pinout de la placa que veremos: 
+STM32 ofrece una amplia gama de microcontroladores de 32-bits y es bastante popular entre ingenieros y aficionados. En particular, el [STM32F103C8T6](https://www.st.com/en/microcontrollers-microprocessors/stm32f103c8.html) -el chip usado en la placa Blue Pill- es un microcontrolador de 32 bits basado en arquitectura ARM CORTEX M3. Tiene 48 pins y 64KB de memoria flash. A continuación podemos sus principales características:
+
+1. Frecuancia máxima de trabajo – 72MHz
+2. I2C Buses – 2
+3. SPI Buses – 2
+4. CAN Buses – Yes
+5. Entradas Analógicas – 10
+6. Pines PWM  – 15
+7. USART Buses – 3
+8. GPIO – 32
+9. Resolución ADC – 12 bit
+10. Nivel Cuantización – 4096
+11. Resolución PWM – 16 bit
+12. SRAM (Datos) – 20KB
+13. Memoria Flash (Código) – 64KB
+
+En la figura podemos encontrar el pinout de la placa Blue Pill: 
 
 ![BluePill pinout](https://github.com/pensactius/STM32F103xx-BluePill-/blob/main/wiki/STM32-Blupill_Pinout.png)
 

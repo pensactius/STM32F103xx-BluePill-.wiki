@@ -60,7 +60,7 @@ Una vez configurado el modo de operación como Push-Pull, ya está todo listo pa
 
 ![Registro GPIO_CODR](https://www.gadgetronicx.com/wp-content/uploads/2020/03/PORTC_ODR-register.png)
 
-Este es el registro que controla la salida de los pines del puerto C. Todos los bis de este registro son de lectura/escritura. Para activar un pin concreto lo que hay que hacer es escribir un 1 en el bit correspondiente del registro. En nuestro caso queremos activar y desactivar el pin PC13, por tanto deberemos escribir un "1" en el bit `ODR13` (activar) y un "0" (desactivar).
+Este es el registro que controla la salida de los pines del puerto C. Todos los bits de este registro son de lectura/escritura. Para activar un pin concreto lo que haremos será escribir un 1 en el bit correspondiente del registro. En nuestro caso queremos activar y desactivar el pin PC13, por tanto deberemos escribir un "1" (activar) o un "0" (desactivar) en el bit `ODR13` .
 
 # Placa de desarrollo STM32 Blue Pill
 

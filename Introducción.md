@@ -112,7 +112,7 @@ A continuación deberás usar esta nueva entrada para descargar las placas STM32
 ![](https://github.com/pensactius/STM32F103xx-BluePill-/blob/main/wiki/boards_stm32f1xx.png)
 
 * Esto instalará las placas de la serie STM32F1 en el IDE de Arduino.
-* Ahora en el apartado de Placa: deberás ver las placas basadas en ESP32. Deberás seleccionar la correspondiente (o una equivalente). Nosotros trabajaremos con la placa ESP_WROOM-32D, así que seleccionaremos "ESP32 DEV Module".
+* Ahora en el apartado de Placa: deberás ver las placas STM32 soportadas de la serie STM32F103. Para programar la Blue Pill usaremos `Generic STM32F103C series`.
 
 ![](https://github.com/pensactius/STM32F103xx-BluePill-/blob/main/wiki/boards_stm32f103c_generic.png)
 

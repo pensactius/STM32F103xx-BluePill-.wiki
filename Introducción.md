@@ -116,3 +116,36 @@ A continuación deberás usar esta nueva entrada para descargar las placas STM32
 
 ![](https://github.com/pensactius/STM32F103xx-BluePill-/blob/main/wiki/boards_stm32f103c_generic.png)
 
+# Conexión del adaptador serie USB
+
+El adaptador FTDI convierte las señales que van por el USB a una comunicación serie de forma que nuestra placa las pueda entender. Las conexiones a la placa se muestran a continuación. Recuerda que deberás poner la placa en modo programación cambiando el puente `boot0` a la posición "1".
+
+![Conexion placa <-> FTDI](https://www.gadgetronicx.com/wp-content/uploads/2020/03/6.png)
+
+Deberás configurar el editor de Arduino para que use el adaptador serie como método de carga seleccionando `Upload method: "Serial"` como se muestra a continuación:
+
+![](https://github.com/pensactius/STM32F103xx-BluePill-/blob/main/wiki/stm32_serial_upload.png)
+
+# Hola Mundo - Parpadeo STM32
+
+```C++
+int ledPin = PC13;
+
+void setup() {
+  pinMode(ledPin, OUTPUT);  
+  Serial.begin(115200);
+}
+
+void loop() {
+  Serial.println("ENCENDIDO");
+  digitalWrite(ledPin, HIGH);
+  delay(1000);
+
+  Serial.println("APAGADO");
+  digitalWrite(ledPin, LOW);
+  delay(500);
+
+}
+```
+
+El LED está internamente conectado al Pin 13 del controlador STM32. Activamos y desactivamos PC13 para encender durante un segundo (1000 ms) el LED y apagarlo 500 ms. Además hemos hecho uso del monitor serie para mostrar el estado del LED. Fíjate que hemos usado una velocidad de transferencia mayor. Es común en estas placas STM32 usar velocidades serie de 115200 baudios.

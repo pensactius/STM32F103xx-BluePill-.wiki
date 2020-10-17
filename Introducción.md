@@ -72,4 +72,11 @@ Esta placa STM32, popularmente conocida como Blue Pill, tiene un microcontrolado
 
 # Programando la placa STM32
 
+Espero que se entienda un poco mejor los detalles involucrados en programar un microcontrolador STM32. Aunque usaremos el IDE de Arduino con las librerías de STM32, es importante entender qué sucede por debajo. Veamos como programar esta placa usando el IDE de Arduino. 
+
+El primer inconveniente que tiene esta placa es que, de fábrica, no podemos cargar el programa directamente desde USB. Para poder cargar el programa al STM32 necesitamos una adaptador FTDI, es decir, un conversor serie a USB. Hay métodos para cargar los programas desde el USB, pero implica cargar primero un _bootloader_ usando el adaptador FTDI. 
+
+Si buscas `USB a TTL` en Aliexpress encontrarás muchos a elegir.  Nosotros usaremos uno parecido a [este:](https://es.aliexpress.com/item/4000159560111.html?spm=a2g0o.productlist.0.0.590a4265CWFU27&algo_pvid=6d484449-a1a4-4179-a8e5-53b7d6823013&algo_expid=6d484449-a1a4-4179-a8e5-53b7d6823013-21&btsid=0b0a187b16029150424016044e39bd&ws_ab_test=searchweb0_0,searchweb201602_,searchweb201603_)
+
+![USB to TTL](https://tienda.siliceo.es/img/descriptions/5682813ebf0a7-cp2102_USB_uart_ttl_rs232_cable_serie_4.jpg)
 

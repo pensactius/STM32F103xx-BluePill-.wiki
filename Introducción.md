@@ -80,3 +80,39 @@ Si buscas `USB a TTL` en Aliexpress encontrarás muchos a elegir.  Nosotros usar
 
 ![USB to TTL](https://tienda.siliceo.es/img/descriptions/5682813ebf0a7-cp2102_USB_uart_ttl_rs232_cable_serie_4.jpg)
 
+
+# Añadir STM32 al Gestor de Placas de Arduino
+
+Para poder trabajar con placas STM32 deberemos instalar los archivos de estas placas en el editor de Arduino desde el Gestor de Tarjetas.
+
+Para instalar las placas STM32 sigue estos pasos:
+
+* Abre el IDE Arduino. Asegúrate de usar la versión 1.8 o superior.
+* Haz clic en el menú Archivo en la barra superior del menú.
+* Haz clic en Preferencias. Se abrirá el cuadro de diálogo Preferencias.
+* Deberías estar en la pestaña Ajustes del cuadro de diálogo Preferencias.
+* Busca el apartado “Gestor de URLs Adicionales de Tarjetas”.
+* Si ya hay texto en ese cuadro de texto añade una coma al final de este y continúa con el siguiente paso.
+* Pega el siguiente enlace en el cuadro de texto – http://dan.drown.org/stm32duino/package_STM32duino_index.json
+* Haz Clic en el botón OK para guardar los cambios.
+
+Debería quedar algo así:
+
+![](https://github.com/pensactius/STM32F103xx-BluePill-/blob/main/wiki/boards_stm32.png)
+
+A continuación deberás usar esta nueva entrada para descargar las placas STM32F1xx al IDE de Arduino:
+
+* En el IDE de Arduino haz clic en el menú Herramientas.
+* Busca el apartado de Placa: (i.e. Placa: Arduino/Genuino Uno).
+* Se abrirá un submenú cuando selecciones la entrada Placa:.
+* En la parte superior del submenu aparece Gestor de Tarjetas... Haz clic en éste para abrir el cuadro de diálogo Gestor de Tarjetas.
+* En el filtro de búsqueda teclea stm32f1”.
+* Deberías encontrar “STM32F1xx/GD32F1xx boards by stm32duino”. La última versión a fecha de este artículo es la `2020.8.9`. Selecciona esta entrada y haz clic en el botón Instalar.
+
+![](https://github.com/pensactius/STM32F103xx-BluePill-/blob/main/wiki/boards_stm32f1xx.png)
+
+* Esto instalará las placas de la serie STM32F1 en el IDE de Arduino.
+* Ahora en el apartado de Placa: deberás ver las placas basadas en ESP32. Deberás seleccionar la correspondiente (o una equivalente). Nosotros trabajaremos con la placa ESP_WROOM-32D, así que seleccionaremos "ESP32 DEV Module".
+
+![](https://github.com/pensactius/STM32F103xx-BluePill-/blob/main/wiki/boards_stm32f103c_generic.png)
+

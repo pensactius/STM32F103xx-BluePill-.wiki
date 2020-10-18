@@ -10,7 +10,7 @@ _(Información extraída de [Gadgetronicx](https://www.gadgetronicx.com/stm32-mi
 
 STM32 ofrece una amplia gama de microcontroladores de 32-bits y es bastante popular entre ingenieros y aficionados. En particular, el [STM32F103C8T6](https://www.st.com/en/microcontrollers-microprocessors/stm32f103c8.html) -el chip usado en la placa Blue Pill- es un microcontrolador de 32 bits basado en arquitectura ARM CORTEX M3. Tiene 48 pins y 64KB de memoria flash. A continuación podemos sus principales características:
 
-* Frecuancia máxima de trabajo – 72MHz
+* Frecuencia máxima de trabajo – 72MHz
 * I2C Buses – 2
 * SPI Buses – 2
 * CAN Buses – Yes
@@ -80,12 +80,54 @@ Si buscas `USB a TTL` en Aliexpress encontrarás muchos a elegir.  Nosotros usar
 
 ![USB to TTL](https://tienda.siliceo.es/img/descriptions/5682813ebf0a7-cp2102_USB_uart_ttl_rs232_cable_serie_4.jpg)
 
+# Programación de STM32 desde Arduino
 
-# Añadir STM32 al Gestor de Placas de Arduino
+Para poder trabajar con placas STM32 deberemos instalar los archivos de estas placas en el editor de Arduino desde el Gestor de Tarjetas, también conocido como *stm32duino*. A fecha de escribir este artículo (Octubre de 2020) existen dos variantes de stm32duino para programar STM32 desde Arduino:
 
-Para poder trabajar con placas STM32 deberemos instalar los archivos de estas placas en el editor de Arduino desde el Gestor de Tarjetas.
+*Arduino STM32*
+https://github.com/rogerclarkmelbourne/Arduino_STM32
 
-Para instalar las placas STM32 sigue estos pasos:
+Probablemente el más utilizado, pero soporta muy pocas variantes de placas STM32.
+
+__Ventajas__
+
+* Funciona con Maple mini, también con las versiones con carga desde USB
+* Funciona a partir del IDE 1.6.3 +
+* Con una larga vida por detrás, con lo que muchos de los fallos han sido corregidos.
+
+__Desventajas__
+
+* El código original se creó por el 2011 y no usa las cabeceras estandard de STM ni la Standard Peripheral Library. Esto significa que añadir nuevas funcionalidades hardware i.e. CAN Bus o I2S es más complicado y debe programarse desde cero. (No había código propio de STM para la gama F103 hasta comienzos de 2015)
+
+* Más difícil de portar a otros micros como el STM32F4 ya que todo el código debe ser re-escrito, en lugar de poder usar el código disponible desde STM
+
+Arduino STM32 es un derivado de [libmaple](https://github.com/leaflabs/libmaple), desarrollada inicialmente por LeafLabs para sus placas Maple y Maple mini. LibMapple se escribió en 2012 y sólo soporta Arduino 0022 (pre Arduino 1.0).
+
+LibMaple y por tanto Arduino STM32 sólo soportan la serie STM32F103, aunque la versión que instalaremos también soporta algunas placas de la gama STM32F4.
+
+*STM Core boards*
+https://github.com/stm32duino
+
+STM ha creado su propia versión oficial, [Arduino Core](https://github.com/stm32duino/Arduino_Core_STM32), que soporta múltples MCUs de la familia STM32.
+
+Basado en STM HAL, puede instalarse o bien desde github o directamente desde el Gestor de Tarjetas de Arduino.
+
+__Ventajas__
+
+* Al usar STM HAL es más fácil portar a otros MCUs STM32
+* Al usar STM HAL añadir funcionalidades extra como SDIO debería ser más fácil que comenzar desde cero
+* Desarrollado por programadores profesionales (Wi6Labs), usando las especificaciones modernas de Arduino
+
+__Desventajas__
+
+* Probablemente usa más memoria RAM y Flash ya que las librerías HAL consumen algo más de memoria que la librería LibMaple
+* Personalmente, la principal desventaja que encuentro es que no viene incluído el programa Open Source _stm32flash_ para cargar los binarios (que sí viene en Arduino STM32 de Roger Clark). Para cargar los binarios a la placa deberemos descargar el programa [STM32CubeProgrammer](https://www.st.com/en/development-tools/stm32cubeprog.html#overview&secondary=st-get-software). Este programa, a su vez, requiere de una instalación de Java 8 update 261 que habrá que instalar también si no la tenemos ya instalada.
+
+Ambas versiones siguen desarrollándose activamente y reciben actualizaciones (al menos a fecha de escribir estas líneas). Realmente no hay una opción mejor que la otra, ya que cada una tiene sus ventajas e inconvenientes. Comenzaré explicando la instalación de __Arduino STM32__ de Roger Clark.
+
+# Añadir Arduino STM32 al Gestor de Placas de Arduino
+
+Para instalar Arduino STM32 sigue estos pasos:
 
 * Abre el IDE Arduino. Asegúrate de usar la versión 1.8 o superior.
 * Haz clic en el menú Archivo en la barra superior del menú.

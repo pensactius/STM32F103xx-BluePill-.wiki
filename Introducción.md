@@ -84,7 +84,7 @@ Si buscas `USB a TTL` en Aliexpress encontrarás muchos a elegir.  Nosotros usar
 
 Para poder trabajar con placas STM32 deberemos instalar los archivos de estas placas en el editor de Arduino desde el Gestor de Tarjetas, también conocido como *stm32duino*. A fecha de escribir este artículo (Octubre de 2020) existen dos variantes de stm32duino para programar STM32 desde Arduino:
 
-*Arduino STM32*
+**Arduino STM32**
 https://github.com/rogerclarkmelbourne/Arduino_STM32
 
 Probablemente el más utilizado, pero soporta muy pocas variantes de placas STM32.
@@ -105,20 +105,20 @@ Arduino STM32 es un derivado de [libmaple](https://github.com/leaflabs/libmaple)
 
 LibMaple y por tanto Arduino STM32 sólo soportan la serie STM32F103, aunque la versión que instalaremos también soporta algunas placas de la gama STM32F4.
 
-*STM Core boards*
+**STM Core boards**
 https://github.com/stm32duino
 
 STM ha creado su propia versión oficial, [Arduino Core](https://github.com/stm32duino/Arduino_Core_STM32), que soporta múltples MCUs de la familia STM32.
 
 Basado en STM HAL, puede instalarse o bien desde github o directamente desde el Gestor de Tarjetas de Arduino.
 
-__Ventajas__
+_Ventajas_
 
 * Al usar STM HAL es más fácil portar a otros MCUs STM32
 * Al usar STM HAL añadir funcionalidades extra como SDIO debería ser más fácil que comenzar desde cero
 * Desarrollado por programadores profesionales (Wi6Labs), usando las especificaciones modernas de Arduino
 
-__Desventajas__
+_Desventajas_
 
 * Probablemente usa más memoria RAM y Flash ya que las librerías HAL consumen algo más de memoria que la librería LibMaple
 * Personalmente, la principal desventaja que encuentro es que no viene incluído el programa Open Source _stm32flash_ para cargar los binarios (que sí viene en Arduino STM32 de Roger Clark). Para cargar los binarios a la placa deberemos descargar el programa [STM32CubeProgrammer](https://www.st.com/en/development-tools/stm32cubeprog.html#overview&secondary=st-get-software). Este programa, a su vez, requiere de una instalación de Java 8 update 261 que habrá que instalar también si no la tenemos ya instalada.

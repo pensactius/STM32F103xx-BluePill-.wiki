@@ -89,13 +89,13 @@ https://github.com/rogerclarkmelbourne/Arduino_STM32
 
 Probablemente el más utilizado, pero soporta muy pocas variantes de placas STM32.
 
-__Ventajas__
+_Ventajas_
 
 * Funciona con Maple mini, también con las versiones con carga desde USB
 * Funciona a partir del IDE 1.6.3 +
 * Con una larga vida por detrás, con lo que muchos de los fallos han sido corregidos.
 
-__Desventajas__
+_Desventajas_
 
 * El código original se creó por el 2011 y no usa las cabeceras estandard de STM ni la Standard Peripheral Library. Esto significa que añadir nuevas funcionalidades hardware i.e. CAN Bus o I2S es más complicado y debe programarse desde cero. (No había código propio de STM para la gama F103 hasta comienzos de 2015)
 

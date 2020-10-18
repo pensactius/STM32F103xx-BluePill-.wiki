@@ -108,7 +108,7 @@ LibMaple y por tanto Arduino STM32 sólo soportan la serie STM32F103, aunque la 
 **STM Core boards**
 https://github.com/stm32duino
 
-STM ha creado su propia versión oficial, [Arduino Core](https://github.com/stm32duino/Arduino_Core_STM32), que soporta múltples MCUs de la familia STM32.
+STM ha creado su propia versión oficial, [Arduino Core](https://github.com/stm32duino/Arduino_Core_STM32), que soporta múlitples MCUs de la familia STM32.
 
 Basado en STM HAL, puede instalarse o bien desde github o directamente desde el Gestor de Tarjetas de Arduino.
 
@@ -190,4 +190,4 @@ void loop() {
 }
 ```
 
-El LED está internamente conectado al Pin 13 del controlador STM32. Activamos y desactivamos PC13 para encender durante un segundo (1000 ms) el LED y apagarlo 500 ms. Además hemos hecho uso del monitor serie para mostrar el estado del LED. Fíjate que hemos usado una velocidad de transferencia mayor. Es común en estas placas STM32 usar velocidades serie de 115200 baudios.
+El LED está internamente conectado al Pin PC13 del controlador STM32. Activamos y desactivamos PC13 para encender durante un segundo (1000 ms) el LED y apagarlo 500 ms. Además hemos hecho uso del monitor serie para mostrar el estado del LED. Fíjate que hemos usado una velocidad de transferencia mayor. Es común en estas placas STM32 usar velocidades serie de 115200 baudios.
